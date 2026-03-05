@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.8"
 license = {text = "Apache-2.0"}
 authors = [
-    {name = "ibitato", email = "ibitato@example.com"}
+    {name = "ibitato", email = "ibitato@gmail.com"}
 ]
 keywords = ["diffusion", "prompts", "database", "sqlite", "ai", "ml"]
 classifiers = [
