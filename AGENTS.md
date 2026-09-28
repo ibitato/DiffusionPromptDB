@@ -4,7 +4,7 @@
 
 **Project Name**: DiffusionPromptDB  
 **Description**: SQLite database for Stability Diffusion Prompts  
-**Author**: ibitato (REDACTED_EMAIL)  
+**Author**: ibitato  
 **Version**: 0.1.0  
 **License**: Apache 2.0
 
@@ -720,7 +720,7 @@ When CI/CD is set up:
 
 ## Questions?
 
-For questions about this project, contact: REDACTED_EMAIL
+For questions about this project, open an issue at https://github.com/ibitato/DiffusionPromptDB/issues
 
 ---
 

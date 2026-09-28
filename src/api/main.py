@@ -15,7 +15,7 @@ Features:
     - Health monitoring endpoints
     - User preferences management
 
-Author: ibitato (REDACTED_EMAIL)
+Author: ibitato
 License: Apache 2.0
 Version: 1.0.0
 """

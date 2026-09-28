@@ -2,7 +2,7 @@
 
 PostgreSQL database for Stability Diffusion Prompts
 
-**Author**: ibitato (REDACTED_EMAIL)  
+**Author**: ibitato  
 **License**: Apache 2.0
 
 ## Features
